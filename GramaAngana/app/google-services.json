@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "163711842755",
+    "project_id": "grama-angana-3dbd0",
+    "storage_bucket": "grama-angana-3dbd0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:163711842755:android:263add2a6ef96489466576",
+        "android_client_info": {
+          "package_name": "com.example.grama_angana"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4wolonB0FqItJuWNG0YCuUwJclRwksxY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
